@@ -1,1 +1,3 @@
-Welcome to the h2o wiki!
+Welcome to H2Ov2.
+
+User stories: [https://github.com/harvard-lil/h2o/wiki/User-Stories](https://github.com/harvard-lil/h2o/wiki/User-Stories)
