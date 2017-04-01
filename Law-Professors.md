@@ -47,7 +47,7 @@ Some law professors will be skeptical that technology can improve on traditional
 
 Some law professors are fortunate to have help. Many delegate administrative work to a faculty assistant. Some rely on student researchers for more routine aspects of producing scholarship or selecting and preparing course materials.
 
-### Research Questions
+## Research Questions
 
 - When in their careers do professors select casebooks?
 - How do they select casebooks?
