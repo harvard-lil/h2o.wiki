@@ -1,6 +1,6 @@
-H2O lets users annotate cases and other content. Annotation is a core feature of H2O, and it takes four forms: (1) hiding text, (2) highlighting text, (3) commenting on text and (4) linking text to other content on the web. 
+Annotation is a core feature of H2O. 
 
-## What's the user need?
+## What's the User Need?
 
 ### Editing Source Materials
 
@@ -12,6 +12,17 @@ Law students use close, purposeful, systematic reading techniques to analyze cas
 
 Law professors sometimes wish to provide students with commentary and context as they read assigned cases. In the print-only world, where the publisher and book author control the text, this is difficult. 
 
-## What does H2O do to address this need?
+## What Does H2O Do to Address This Need?
 
-In H2O, authors start with the full text of a case and can edit it down through annotations. 
+H2O lets people annotate cases and other texts. Annotations take four forms: (1) hiding text, (2) highlighting text, (3) commenting on text and (4) linking text to other materials.
+
+To annotate a case, users have to [clone](https://github.com/harvard-lil/h2o/wiki/Cloning-and-Forking) it first to create a copy that they own, control and can annotate all they want.
+
+### Hiding Text
+
+People who want to edit cases down from the full-length original can hide unwanted text. 
+
+First, select the unwanted text. Second, pick either the "hide" or the "replace text" icon. The "replace text" icon substitutes the selected text with the user's text.
+
+H2O hides the selected text, replacing it with an ellipsis. Other users can click on the ellipsis to reveal the hidden text. 
+
