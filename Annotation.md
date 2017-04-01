@@ -26,3 +26,11 @@ First, select the unwanted text. Second, pick either the "hide" or the "replace 
 
 H2O hides the selected text, replacing it with an ellipsis. Other users can click on the ellipsis to reveal the hidden text. 
 
+### Highlighting Text
+
+
+### Commenting on Text
+
+
+### Linking Text to Other Web Resources
+
