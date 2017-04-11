@@ -1,1 +1,3 @@
-These are user stories
+* [Law professors](https://github.com/harvard-lil/h2o/wiki/Law-Professors)
+* [Faculty assistants](https://github.com/harvard-lil/h2o/wiki/Faculty-Assistants)
+* Law students
