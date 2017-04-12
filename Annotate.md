@@ -34,3 +34,4 @@ H2O hides the selected text, replacing it with an ellipsis. Other users can clic
 
 ### Linking Text to Other Web Resources
 
+## Research Questions
