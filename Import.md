@@ -1,1 +1,1 @@
-Import is a secondary feature designed to help faculty create new books.
+Import is a secondary feature designed to help faculty create content for their books.
