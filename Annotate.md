@@ -8,7 +8,7 @@ Annotation is a core feature of H2O.
 
 ### Highlighting, Commenting and Linking
 
-[Law students](https://github.com/harvard-lil/h2o/wiki/Law-Students) use close, purposeful, systematic reading techniques to analyze cases. It's common, for example, for students to mark up different parts of a case to identify the parties, issue(s), facts, key arguments and the court's holding, to record their questions and reactions, and to note connections to other resources. In the print world, students often use multi-color highlighting and notes in the margins.
+[Law students](https://github.com/harvard-lil/h2o/wiki/Law-Students) use close, purposeful, systematic reading techniques to analyze cases. It's common, for example, for students to mark up different parts of a case to identify the parties, issue(s), facts, key arguments and the court's holding, to record their questions and reactions, and to note connections to other resources. In the print world, students often use multi-color highlighting and notes in the margins, as well as post-it flags/notes.
 
 Law professors sometimes wish to provide students with commentary and context as they read assigned cases. In the print-only world, where the publisher and book author control the text, this is difficult. 
 
