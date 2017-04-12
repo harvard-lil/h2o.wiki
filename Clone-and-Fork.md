@@ -10,4 +10,6 @@ All these individuals may also seek to clone a single item - such as an annotate
 
 ## What does H2O do to address this need?
 
-H2O allows logged-in users to clone an item, chapter or full book. By clicking the 'Clone' button when viewing a book or item, H2O creates a copy of the item, including its contents and annotations, for the user. The user can then view this book/item to make (or modify) annotations and share it with others.
+H2O allows logged-in users to clone an item, chapter or full book. 
+
+By clicking the 'Clone' button when viewing a book or item, H2O creates a copy of the item, including its contents and annotations, for the user. The user can then view this book/item to make (or modify) annotations and share it with others.
