@@ -1,6 +1,6 @@
 ## What's the user need?
 
-**Students** need their own copy of the faculty member's casebook to make their own annotations (comments, adding links, highlighting) to. Their copy can also be shared with other students to view or discuss. 
+**Students** need a copy of the faculty member's casebook to make their own annotations (comments, adding links, highlighting) to. Their copy can also be shared with other students to view or discuss. 
 
 **Faculty clone their own book** when they want to keep a record of a previous version used, but make edits to it for an upcoming iteration of the course. This also applies to **TAs and FAs** who are working with their instructor to this end.
 
