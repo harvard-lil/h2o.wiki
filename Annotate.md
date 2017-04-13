@@ -28,10 +28,22 @@ H2O hides the selected text, replacing it with an ellipsis. Other users can clic
 
 ### Highlighting Text
 
+People who want to draw attention to, or 'color-code' sections of cases or texts, can use the highlight function.
+
+First, select the text. Second, pick "highlight." The selected text is now highlighted yellow.
 
 ### Commenting on Text
 
+People who want to add a comment or note to cases can use the Add a Note function cases down from the full-length original can hide unwanted text. 
+
+First, select the text to be commented on. Second, select "Add a note." This will present a field you can type your comment in. This will place a paperclip on the margin, which can be clicked on to reveal the comment. 
 
 ### Linking Text to Other Web Resources
+
+People who want to add a link to the web on text can do so with the Add a Link function. 
+
+First, select the text you wish to have the link applied to. Second, select "add a link" and enter the URL you wish to include.
+
+This will place a paperclip on the margin, which can be clicked on to reveal the comment. 
 
 ## Research Questions
