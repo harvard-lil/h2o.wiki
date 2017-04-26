@@ -2,7 +2,7 @@
 
 Students taking a law school course whose materials will be on H2O will be spending many hours reading cases and texts on the platform. They need to have a clear, easy to navigate way to move through the materials, interact with annotations, and move from one section to the next without disrupting the flow of their studying. 
 
-Other readers include faculty reading their fellow instructors' materials (ex. to determine whether or not to utilize their book for their own course), and others reading items on the site for their own self-driven legal education or to view a particular case opinion.
+Other readers include faculty reading their fellow instructors' materials (for ex. to determine whether or not to utilize that book for their own course), and others reading items on the site for their own self-driven legal education or to view a particular case opinion.
 
 ## How does H2O address this need?
 
