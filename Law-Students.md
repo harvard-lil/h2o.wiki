@@ -6,7 +6,7 @@ Law school is notorious for the sheer amount of pages it expects law students to
 
 A collection of these opinions - with edits (see below) - are gathered, along with pre-case summaries (known as 'precis') in law textbooks known as casebooks, which are generally organized by topic (corporate law, criminal law, etc.)
 
-Making highlights, and/or adding comments to ones casebook is common as it helps them learn as they go through the course.
+Making highlights, and/or adding comments to one's casebook is common as it helps the student learn as they go through the course.
 
 ## Law Student's casebooks are very dense
 
