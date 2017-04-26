@@ -14,8 +14,12 @@ Court opinions are dense and not particularly readable, which compounds the read
 
 ## Law Students like to have materials both digitally and on paper
 
-Law Students like to have access to materials digitally, since this lets them view cases/resources without having to lug around a casebook (or exported H2O book). Many also like having access to a printed version as well, as some find it easier to read and take notes on paper than on a device. Additionally, some courses don't allow laptops in the classroom, so a paper version lets the student still bring the materials into the classroom.
+Law Students like to have access to materials digitally, since this lets them view cases/resources without having to lug around a casebook (or exported H2O book). 
+
+Many also like having access to a printed version as well, as some find it easier to read and take notes on paper than on a device. Additionally, some courses don't allow laptops in the classroom, so a paper version lets the student still bring the materials into the classroom.
 
 ## Law Students are stressed 
 
-Law School is a rigorous, academically-demanding experience, and law students can be competitive. Their days are often tightly scheduled and they don't want to deal with interfaces not loading, or issues in accessing or exporting content. Students who are assisting professors with their materials also don't want to have to spend long amounts of time learning how to navigate H2O to assist their professor.
+Law School is a rigorous, academically-demanding experience, and law students can be competitive. Their days are often tightly scheduled and they don't want to deal with interfaces not loading, or issues in accessing or exporting content. 
+
+Students who are assisting professors with their materials also don't want to have to spend long amounts of time learning how to navigate H2O to assist their professor.
