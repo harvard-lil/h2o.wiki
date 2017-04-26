@@ -1,3 +1,5 @@
+A law student is an individual - generally with at least an undergraduate degree - who is pursuing a degree in law often with the end of becoming a lawyer. 
+
 Law students
 
 -digitally, set
