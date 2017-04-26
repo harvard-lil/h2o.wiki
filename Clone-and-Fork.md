@@ -7,7 +7,7 @@ Faculty
 Students 
 * clone books when they want to make their own annotations. Their copy can also be shared with other students to view or discuss. 
 
-All these individuals may also seek to clone a single item - such as an annotated case or text block - or chapter to acquire their own copy of it to make annotations and share with others.
+All these individuals may also seek to clone a single item - such as an annotated case or text block - or chapter/section to have their own copy of it to make annotations and share with others.
 
 ## What does H2O do to address this need?
 
