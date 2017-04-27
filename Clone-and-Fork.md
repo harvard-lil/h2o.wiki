@@ -1,7 +1,7 @@
 ## What's the user need?
 
 Faculty 
-* clone their own books when they want to keep a record of a previous version used, but make edits to it for an upcoming iteration of the course. )This also applies to TAs and FAs who are working with their instructor to this end).
+* clone their own books when they want to keep a record of a previous version used, but make edits to it for an upcoming iteration of the course. This also applies to TAs and FAs who are working with their instructor to this end.
 * clone other books when they want to adapt those existing books. Their modifications may be major, or minor, but still seek to use the other casebook as a base.
 
 Students 
