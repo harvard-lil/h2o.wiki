@@ -1,4 +1,4 @@
-A law professor is a teacher and scholar who works at a law school. Law professors focus their teaching and writing on particular areas of law, such as Contracts, Torts, Civil Procedure, Criminal Law, Property, Constitutional Law or countless others. They are experts in their fields of law. 
+A law professor is a lawyer, teacher and scholar who works at a law school. Law professors focus their teaching and writing on particular areas of law, such as Contracts, Torts, Civil Procedure, Criminal Law, Property, Constitutional Law or countless others. They are experts in their fields of law. 
 
 ## Law Professors Care About Course Materials
 
