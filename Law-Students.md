@@ -2,7 +2,7 @@ A law student is an individual - generally with at least an undergraduate degree
 
 ## Law students read a lot
 
-Law school is notorious for the sheer amount of pages it expects law students to read. Law in the US is based on statues, as well as court opinions authored by judges: these opinions include the details of the case being decided, references to and quotes from related opinions, as well as the opinion of the author and, often, dissenting opinions.
+Law school is notorious for the sheer amount of pages law students must read. Law in the US derives from primary legal materials, such as statutes, government regulations and court decisions authored by judges. These decisions (aka "opinions" or "cases") include the details of the case being decided, citations to and quotes from related opinions, as well as the opinion of the author and, often, dissenting opinions.
 
 A collection of these opinions - with edits (see below) - are gathered, along with pre-case summaries (known as 'precis') in law textbooks known as casebooks, which are generally organized by topic (corporate law, criminal law, etc.)
 
@@ -18,8 +18,8 @@ Law Students like to have access to materials digitally, since this lets them vi
 
 Many also like having access to a printed version as well, as some find it easier to read and take notes on paper than on a device. Additionally, some courses don't allow laptops in the classroom, so a paper version lets the student still bring the materials into the classroom.
 
-## Law Students are stressed 
+## Law Students Are Busy 
 
-Law School is a rigorous, academically-demanding experience, and law students can be competitive. Their days are often tightly scheduled and they don't want to deal with interfaces not loading, or issues in accessing or exporting content. 
+Law school is a rigorous, demanding experience. In many schools, law students compete with each other for grades and other accolades, which greatly influence job prospects post-graduation. Students' days are tightly scheduled and they don't want to deal with interfaces not loading, or issues in accessing or exporting content. 
 
 Students who are assisting professors with their materials also don't want to have to spend long amounts of time learning how to navigate H2O to assist their professor.
