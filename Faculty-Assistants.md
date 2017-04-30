@@ -14,6 +14,6 @@ Instructors teaching courses is a repeated activity, so the less work an FA has 
 
 Some instructors like to prepare course material packets throughout the semester for their students to pick up at a place like a copy center. Some FAs are thus tasked with merely exporting materials and sending a PDF of them to a copy center, while others are tasked to do a bit more work, for example: exporting a casebook section, creating a PDF of any outside links that are referenced in that section, then inserting them into the the casebook section PDF.
 
-## Faculty assistants greatly vary in their tech know-how
+## Faculty assistants vary in comfort with web applications
 
-There is often a large variance in tech know-how between various Faculty Assistants. Some are high-powered users with extensive experience in putting together materials using browsers, Acrobat, etc., and others have small amounts of tech know-how. 
+There can be wide variance in tech-savvy among FAs, especially when it comes to adopting new technology. All are experts in the various systems their faculty and institutions require, but learning new technology is an added burden on an otherwise heavy workload. Specific to digital publishing, some FAs are expert in putting together materials using browsers, Acrobat, etc.. Others are less familiar with these systems.  
