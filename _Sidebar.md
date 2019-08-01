@@ -1,13 +1,13 @@
 * [Welcome](https://github.com/harvard-lil/h2o/wiki/Welcome)
 * [User Stories]
-  * [Faculty]
-    * [Faculty Assistants]
+  * [Law Faculty](https://github.com/harvard-lil/h2o/wiki/Law-Professors)
+    * [Faculty Assistants](https://github.com/harvard-lil/h2o/wiki/Faculty-Assistants)
     * [Research Assistants]
-  * [Students]
+  * [Law Students](https://github.com/harvard-lil/h2o/wiki/Law-Students)
   * [Librarians]
 * [Feature Notes](https://github.com/harvard-lil/h2o/wiki/Feature-Notes)
   * [Creating Casebooks](https://github.com/harvard-lil/h2o/wiki/Create)
-    * [New Casebooks]
+    * [New Casebooks](https://github.com/harvard-lil/h2o/wiki/Starting-Fresh-Book)
     * [Cloning / Forking Casebooks](https://github.com/harvard-lil/h2o/wiki/Clone-and-Fork)
   * [Reading Casebooks](https://github.com/harvard-lil/h2o/wiki/Read)
   * [Annotation](https://github.com/harvard-lil/h2o/wiki/Annotation)
