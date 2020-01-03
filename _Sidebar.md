@@ -4,7 +4,7 @@
     * [Research Assistants](https://github.com/harvard-lil/h2o/wiki/Research-Assistants)
   * [Law Students](https://github.com/harvard-lil/h2o/wiki/Law-Students)
   * [Librarians](https://github.com/harvard-lil/h2o/wiki/Librarians)
-* [Feature Notes](https://github.com/harvard-lil/h2o/wiki/Feature-Notes)
+* [Current Features](https://github.com/harvard-lil/h2o/wiki/Feature-Notes)
   * [Authoring](https://github.com/harvard-lil/h2o/wiki/Create)
     * [New Casebooks](https://github.com/harvard-lil/h2o/wiki/Starting-Fresh-Book)
     * [Cloning / Forking Casebooks](https://github.com/harvard-lil/h2o/wiki/Clone-and-Fork)
