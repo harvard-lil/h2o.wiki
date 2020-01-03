@@ -3,7 +3,7 @@
     * [Faculty Assistants](https://github.com/harvard-lil/h2o/wiki/Faculty-Assistants)
     * [Research Assistants]
   * [Law Students](https://github.com/harvard-lil/h2o/wiki/Law-Students)
-  * [Librarians]
+  * [Librarians](https://github.com/harvard-lil/h2o/wiki/Librarians)
 * [Feature Notes](https://github.com/harvard-lil/h2o/wiki/Feature-Notes)
   * [Creating Casebooks](https://github.com/harvard-lil/h2o/wiki/Create)
     * [New Casebooks](https://github.com/harvard-lil/h2o/wiki/Starting-Fresh-Book)
