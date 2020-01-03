@@ -1,4 +1,4 @@
-* [User Stories]
+* [User Stories](https://github.com/harvard-lil/h2o/wiki/User-Stories)
   * [Law Faculty](https://github.com/harvard-lil/h2o/wiki/Law-Professors)
     * [Faculty Assistants](https://github.com/harvard-lil/h2o/wiki/Faculty-Assistants)
     * [Research Assistants]
