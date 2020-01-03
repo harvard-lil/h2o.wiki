@@ -1,7 +1,7 @@
 * [User Stories](https://github.com/harvard-lil/h2o/wiki/User-Stories)
   * [Law Faculty](https://github.com/harvard-lil/h2o/wiki/Law-Professors)
     * [Faculty Assistants](https://github.com/harvard-lil/h2o/wiki/Faculty-Assistants)
-    * [Research Assistants]
+    * [Research Assistants](https://github.com/harvard-lil/h2o/wiki/Research-Assistants)
   * [Law Students](https://github.com/harvard-lil/h2o/wiki/Law-Students)
   * [Librarians](https://github.com/harvard-lil/h2o/wiki/Librarians)
 * [Feature Notes](https://github.com/harvard-lil/h2o/wiki/Feature-Notes)
