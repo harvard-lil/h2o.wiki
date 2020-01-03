@@ -1,4 +1,3 @@
-* [Welcome](https://github.com/harvard-lil/h2o/wiki/Welcome)
 * [User Stories]
   * [Law Faculty](https://github.com/harvard-lil/h2o/wiki/Law-Professors)
     * [Faculty Assistants](https://github.com/harvard-lil/h2o/wiki/Faculty-Assistants)
